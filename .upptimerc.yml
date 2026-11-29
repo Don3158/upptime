@@ -6,6 +6,10 @@ sites:
     url: https://diamondrentalmn.com
   - name: Peak Exposure Studio
     url: https://peakexposurestudio.com
+      - name: Huckleberry Acres
+    url: https://huckleberryacres.org
+  - name: Regal Puppy Suite
+    url: https://regalpuppysuite.com
   - name: Winding Creek Puppies
     url: https://windingcreekpuppies.com
   - name: DH Bullies
